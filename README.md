@@ -6,8 +6,7 @@ A simple Android application built with Kotlin that tracks satellites using TLE 
 > **Context & Background**
 > - **OQ Technology Internship:** This project was originally developed as a technical assignment to obtain an internship at **OQ Technology**.
 > - **NDA Notice:** Due to a Non-Disclosure Agreement (NDA), the full codebase and proprietary work developed during my internship at OQ Technology cannot be shared publicly.
-> - **Recruitment Purpose:** This repository is publicly available to showcase my software engineering skills, architectural practices, and domain knowledge (Kotlin, Jetpack Compose, MVVM, Orekit, Room DB) to prospective recruiters.
-> - **Job Search:** I am currently actively seeking new job opportunities!
+> - **Public Showcase:** This repository is publicly available to showcase my software engineering skills, architectural practices, and domain knowledge (Kotlin, Jetpack Compose, MVVM, Orekit, Room DB).
 
 ## Features
 
